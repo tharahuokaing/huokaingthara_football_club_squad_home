@@ -1,0 +1,300 @@
+/* Styling for Huokaing Thara FC Squad Home Page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Khmer OS Battambang, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header Navigation */
+header {
+    background: #090d16;
+    color: #fff;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #00f2fe;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+    color: #00f2fe;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #00f2fe;
+}
+
+.lang-switch button {
+    background: #00f2fe;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #090d16;
+    transition: transform 0.2s;
+}
+
+.lang-switch button:hover {
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(9, 13, 22, 0.85), rgba(9, 13, 22, 0.95)),
+                url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+    text-align: center;
+    padding: 5.5rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(0, 242, 254, 0.15);
+    color: #00f2fe;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(0, 242, 254, 0.3);
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    color: #f8fafc;
+    margin-bottom: 1rem;
+}
+
+.motto-text {
+    font-size: 1.2rem;
+    color: #00f2fe;
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: #00f2fe;
+    color: #090d16;
+}
+
+.btn-primary:hover {
+    background: #00c6ff;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #e2e8f0;
+    border: 2px solid #334155;
+}
+
+.btn-secondary:hover {
+    border-color: #00f2fe;
+    color: #00f2fe;
+}
+
+/* Sections */
+.section {
+    padding: 4rem 0;
+}
+
+.section-heading {
+    font-size: 1.8rem;
+    color: #00f2fe;
+    margin-bottom: 1rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #00f2fe;
+}
+
+/* Overview Grid */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.overview-copy p {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+}
+
+.coach-summary {
+    background: #1e293b;
+    padding: 1.25rem 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #00f2fe;
+}
+
+.coach-summary p {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.stats-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.25rem;
+}
+
+.stat-box {
+    background: #1e293b;
+    padding: 1.75rem 1.25rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #00f2fe;
+    margin-bottom: 0.4rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+/* Position Units */
+.dark-band {
+    background: #090d16;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.unit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.75rem;
+}
+
+.unit-card {
+    background: #1e293b;
+    padding: 2rem 1.75rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.featured-unit {
+    border: 2px solid #00f2fe;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.15);
+}
+
+.unit-icon {
+    font-size: 1.9rem;
+    color: #00f2fe;
+    margin-bottom: 1rem;
+}
+
+.unit-card h4 {
+    font-size: 1.25rem;
+    color: #f8fafc;
+    margin-bottom: 0.65rem;
+}
+
+.unit-card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background: #05080f;
+    color: #94a3b8;
+    padding: 3rem 0 1rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-content a {
+    color: #00f2fe;
+    text-decoration: none;
+}
+
+.social-icons a {
+    color: #e2e8f0;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00f2fe;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1rem;
+    font-size: 0.85rem;
+}
